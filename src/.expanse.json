@@ -1,0 +1,207 @@
+{
+  "entrySpaceId": "94819926-5304-4272-a549-b06dc59dc90d",
+  "objects": {
+    "31fbbc19-b85c-4f56-935c-40f63e3745ed": {
+      "components": {},
+      "geometry": null,
+      "id": "31fbbc19-b85c-4f56-935c-40f63e3745ed",
+      "imageTarget": {
+        "name": "conejito"
+      },
+      "material": null,
+      "name": "Marcador · conejito",
+      "order": 3.5,
+      "parentId": "94819926-5304-4272-a549-b06dc59dc90d",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "3bfb3f63-c125-449c-98c0-223e5c352ea4": {
+      "camera": {
+        "type": "perspective",
+        "fov": 60,
+        "nearClip": 0.01,
+        "farClip": 1000,
+        "xr": {
+          "xrCameraType": "world",
+          "phone": "AR",
+          "desktop": "disabled",
+          "headset": "disabled",
+          "direction": "back"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "3bfb3f63-c125-449c-98c0-223e5c352ea4",
+      "material": null,
+      "name": "Cámara",
+      "order": 0.5,
+      "parentId": "94819926-5304-4272-a549-b06dc59dc90d",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "6e709836-d81d-4770-ac2d-652fdb643df4": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.24,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/conejo/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        },
+        "e87b8330-9770-4378-a2eb-0e5b7e72b42d": {
+          "id": "e87b8330-9770-4378-a2eb-0e5b7e72b42d",
+          "name": "inre-material-modelo",
+          "parameters": {
+            "conservarTexturas": true,
+            "offsetX": 0,
+            "offsetY": 0,
+            "repeatX": 1,
+            "repeatY": 1,
+            "wrap": "repeat"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/conejo/lod3.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "6e709836-d81d-4770-ac2d-652fdb643df4",
+      "material": {
+        "type": "basic",
+        "color": "#ffffff",
+        "roughness": 0.6,
+        "metalness": 0.67
+      },
+      "name": "conejo",
+      "order": 0.37867662442276817,
+      "parentId": "31fbbc19-b85c-4f56-935c-40f63e3745ed",
+      "position": [
+        -0.022,
+        0.064,
+        0.316
+      ],
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.128,
+        0.128,
+        0.128
+      ]
+    },
+    "9c8d710e-fefb-4c05-b129-03ef928bf5f6": {
+      "components": {},
+      "geometry": null,
+      "id": "9c8d710e-fefb-4c05-b129-03ef928bf5f6",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Luz ambiental",
+      "order": 1.5,
+      "parentId": "94819926-5304-4272-a549-b06dc59dc90d",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fd45e256-a077-4e70-851e-7747a27e87fe": {
+      "components": {},
+      "geometry": null,
+      "id": "fd45e256-a077-4e70-851e-7747a27e87fe",
+      "light": {
+        "type": "directional",
+        "intensity": 1
+      },
+      "material": null,
+      "name": "Luz direccional",
+      "order": 2.5,
+      "parentId": "94819926-5304-4272-a549-b06dc59dc90d",
+      "position": [
+        20,
+        50,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "spaces": {
+    "94819926-5304-4272-a549-b06dc59dc90d": {
+      "activeCamera": "3bfb3f63-c125-449c-98c0-223e5c352ea4",
+      "id": "94819926-5304-4272-a549-b06dc59dc90d",
+      "name": "Espacio principal"
+    }
+  }
+}

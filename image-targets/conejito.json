@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/conejito_luminance.png",
+  "resources": {
+    "originalImage": "conejito_original.png",
+    "croppedImage": "conejito_cropped.png",
+    "thumbnailImage": "conejito_thumbnail.png",
+    "luminanceImage": "conejito_luminance.png"
+  },
+  "name": "conejito",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 165,
+    "left": 0,
+    "width": 339,
+    "height": 452,
+    "isRotated": false,
+    "originalWidth": 339,
+    "originalHeight": 782
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1795886123882,
+  "updated": 1795886123882
+}

@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "modelId": "conejo",
+  "name": "conejo",
+  "sourceFormat": "usd",
+  "bounds": {
+    "min": [
+      -1.6215540170669556,
+      -1.486087679862976,
+      -1.7189855575561523
+    ],
+    "max": [
+      1.7027949094772339,
+      4.164906024932861,
+      1.80064058303833
+    ],
+    "center": [
+      0.04062044620513916,
+      1.3394091725349426,
+      0.04082751274108887
+    ],
+    "radius": 3.720644897279694
+  },
+  "analysis": {
+    "vertices": 137079,
+    "triangles": 269743,
+    "materials": 2,
+    "submeshes": 6,
+    "fileBytes": 3704661,
+    "hasUvs": true,
+    "hasNormals": true,
+    "hasTangents": false,
+    "hasVertexColors": true,
+    "hasVariedVertexColors": true,
+    "textureCount": 0,
+    "textureMaxResolution": 0,
+    "textureTotalBytes": 0,
+    "dimensions": [
+      3.3243489265441895,
+      5.650993704795837,
+      3.5196261405944824
+    ],
+    "boundingBox": {
+      "min": [
+        -1.6215540170669556,
+        -1.486087679862976,
+        -1.7189855575561523
+      ],
+      "max": [
+        1.7027949094772339,
+        4.164906024932861,
+        1.80064058303833
+      ]
+    },
+    "hasRigging": false,
+    "hasAnimations": false,
+    "hasMorphTargets": false,
+    "estimatedRamBytes": 12660337,
+    "estimatedGpuBytes": 8955676,
+    "issues": [],
+    "needsOptimization": true,
+    "recommendedProfile": "balanced"
+  },
+  "profile": "auto",
+  "lods": [
+    {
+      "level": 0,
+      "path": "lod0.glb",
+      "triangles": 217999,
+      "vertices": 111193,
+      "bytes": 7009628,
+      "geometricError": 0.00027,
+      "screenSizeThreshold": 0.56
+    },
+    {
+      "level": 1,
+      "path": "lod1.glb",
+      "triangles": 57497,
+      "vertices": 30776,
+      "bytes": 1905680,
+      "geometricError": 0.04159,
+      "screenSizeThreshold": 0.32
+    },
+    {
+      "level": 2,
+      "path": "lod2.glb",
+      "triangles": 15239,
+      "vertices": 9462,
+      "bytes": 556764,
+      "geometricError": 0.32921,
+      "screenSizeThreshold": 0.16
+    },
+    {
+      "level": 3,
+      "path": "lod3.glb",
+      "triangles": 4872,
+      "vertices": 4064,
+      "bytes": 219232,
+      "geometricError": 0.7658,
+      "screenSizeThreshold": 0
+    }
+  ],
+  "textures": [],
+  "recommendedInitialLod": 3,
+  "streaming": {
+    "progressive": true,
+    "memoryBudgetMb": 96,
+    "meshCompression": "none",
+    "textureCompression": "webp"
+  },
+  "bakedMaps": {
+    "normal": false,
+    "ao": false,
+    "baseColorFromVertex": false
+  }
+}
